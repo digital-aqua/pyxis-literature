@@ -1,0 +1,8 @@
+registers:
+  sources:
+    description: |-
+      Information sources stored as CSL-JSON.
+    format: json-files
+    path: sources/*.json
+    schema:
+      $ref: https://raw.githubusercontent.com/citation-style-language/schema/master/schemas/input/csl-data.json#/items
